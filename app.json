@@ -34,7 +34,13 @@
               {
                 "url": "https://nexus.banuba.net/repository/maven-releases"
               }
-            ]
+            ],
+            "packagingOptions": {
+              "pickFirst": [
+                "META-INF/LICENSE.md",
+                "META-INF/LICENSE-notice.md"
+              ]
+            }
           }
         }
       ]
