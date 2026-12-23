@@ -43,7 +43,7 @@ function withBanubaActivity(config) {
           "android:name": name,
           "android:exported": "false",
           "android:screenOrientation": "portrait",
-          "android:theme": "@style/CustomIntegrationAppTheme",
+          "android:theme": "@style/VideoCreationTheme",
           "android:windowSoftInputMode": "adjustResize",
           "tools:replace": "android:theme",
         },
